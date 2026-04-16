@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marianne E. Kelly | Menopause: The Liberation Period</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+        
+        :root {
+            --sage: #8A9A5B;
+            --clay: #D27D56;
+            --cream: #FDFBF7;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--cream); color: #333; }
+        h1, h2, h3 { font-family: 'Libre+Baskerville', serif; }
+        
+        /* Smooth Scroll Animations */
+        .fade-in { 
+            opacity: 0; 
+            transform: translateY(30px); 
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out; 
+        }
+        .fade-in.visible { 
+            opacity: 1; 
+            transform: translateY(0); 
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #fdfbf7 0%, #f3e9dc 100%);
+        }
+
+        .book-shadow {
+            filter: drop-shadow(15px 15px 25px rgba(0,0,0,0.2));
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight text-stone-800 uppercase">Marianne E. Kelly</span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#about" class="hover:text-clay transition">The Book</a>
+                <a href="#author" class="hover:text-clay transition">About</a>
+                <a href="#contact" class="hover:text-clay transition">Contact</a>
+                <a href="https://www.amazon.com/dp/B0G5VLQSD7" target="_blank" class="bg-stone-800 text-white px-5 py-2 rounded-full hover:bg-[--clay] transition">Buy Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-20 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <span class="text-[--clay] font-semibold uppercase tracking-widest text-sm">Now Available — Second Edition</span>
+                <h1 class="text-5xl md:text-7xl mt-4 mb-6 leading-tight text-stone-900">Menopause: The <span class="italic text-[--sage]">Liberation</span> Period</h1>
+                <p class="text-lg text-stone-600 mb-8 leading-relaxed max-w-lg">
+                    What if menopause isn't the end of something, but the beginning of everything? Reclaim your power. Trust your inner wisdom.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://www.amazon.com/dp/B0G5VLQSD7" target="_blank" class="bg-[--clay] text-white px-8 py-4 rounded-md shadow-lg hover:brightness-110 transition transform hover:-translate-y-1 font-semibold">Order on Amazon</a>
+                    <a href="#about" class="border border-stone-300 px-8 py-4 rounded-md hover:bg-stone-50 transition text-stone-700">Explore the Vision</a>
+                </div>
+            </div>
+            <div class="relative flex justify-center fade-in" style="transition-delay: 200ms;">
+                <img src="cover.jpg" alt="Menopause: The Liberation Period Book Cover" 
+                     class="w-72 md:w-80 h-auto book-shadow rounded-r-sm transform md:rotate-3 hover:rotate-0 transition-transform duration-700">
+                
+                <div class="absolute -bottom-6 -left-0 md:-left-6 bg-white p-6 shadow-xl rounded-lg hidden lg:block border border-stone-100">
+                    <p class="text-[--sage] font-bold text-xl italic">"A revolution in print."</p>
+                    <p class="text-sm text-stone-500">— Part science, part soul.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl mb-8 fade-in text-stone-800">"You are not alone. You are not broken. You are more powerful than ever."</h2>
+            <div class="h-1 w-24 bg-[--clay] mx-auto mb-12"></div>
+            <p class="text-xl text-stone-600 leading-loose fade-in">
+                Menopause is not one story, but many. From perimenopause to postmenopause, and inclusive of intersex and gender affirming experiences, this book serves as a compassionate guide through the complex physical and emotional changes of this life transition.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-8 bg-white border border-stone-100 rounded-2xl shadow-sm fade-in">
+                    <i class="fa-solid fa-microscope text-[--sage] text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 text-stone-800">Evidence-Based</h3>
+                    <p class="text-stone-500 leading-relaxed">Research supported strategies for managing symptoms like hot flashes, insomnia, and mood shifts.</p>
+                </div>
+                <div class="p-8 bg-white border border-stone-100 rounded-2xl shadow-sm fade-in" style="transition-delay: 150ms;">
+                    <i class="fa-solid fa-leaf text-[--sage] text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 text-stone-800">Holistic Tools</h3>
+                    <p class="text-stone-500 leading-relaxed">Practical breathing techniques, nutrition guidance, and mindset shifts free from diet culture.</p>
+                </div>
+                <div class="p-8 bg-white border border-stone-100 rounded-2xl shadow-sm fade-in" style="transition-delay: 300ms;">
+                    <i class="fa-solid fa-rainbow text-[--sage] text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 text-stone-800">Inclusive Support</h3>
+                    <p class="text-stone-500 leading-relaxed">Dedicated chapters for surgical menopause, premature menopause, and intersex experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="author" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 fade-in">
+                <h2 class="text-4xl mb-6 text-stone-900">Marianne E. Kelly, <span class="text-lg font-sans font-normal text-stone-400">MPH</span></h2>
+                <p class="text-stone-600 mb-6 leading-relaxed">
+                    Marianne is a writer, advocate, and speaker dedicated to transforming the conversation around menopause. What began as a research project for her daughter became a mission to honor inclusivity, compassion, and evidence-based integrative health.
+                </p>
+                <div class="bg-stone-50 p-4 border-l-4 border-[--sage] italic text-stone-500 text-sm">
+                    Note: Fiction works (novels) are published under the pen name <strong>Julie Austyn</strong>.
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center fade-in">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-8 border-white shadow-2xl">
+                    <img src="authorR.jpg" alt="Marianne E. Kelly" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-stone-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl mb-4">Join the Movement</h2>
+            <p class="text-stone-400 mb-10">Be the first to know about the upcoming companion journal and special events for Menopause Awareness Month.</p>
+            
+            <form action="#" method="POST" class="flex flex-col md:flex-row gap-4 mb-12">
+                <input type="email" required placeholder="Enter your email" 
+                       class="flex-1 px-6 py-4 rounded-md bg-stone-800 border border-stone-700 focus:outline-none focus:border-[--clay] transition">
+                <button type="submit" class="bg-[--clay] px-10 py-4 rounded-md font-bold hover:brightness-110 transition">Get Updates</button>
+            </form>
+
+            <div class="grid md:grid-cols-2 gap-8 text-sm text-stone-500 border-t border-stone-800 pt-12">
+                <div>
+                    <h4 class="text-white uppercase tracking-widest mb-2">Email</h4>
+                    <p>marianneekelly_author_444@proton.me</p>
+                </div>
+                <div>
+                    <h4 class="text-white uppercase tracking-widest mb-2">Phone</h4>
+                    <p>203-687-7385</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-stone-900 border-t border-stone-800 text-center text-stone-600 text-[10px] tracking-[0.2em] uppercase">
+        &copy; 2026 Marianne E. Kelly. All Rights Reserved.
+    </footer>
+
+    <script>
+        // Intersection Observer for Scroll Animations
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Basic form submission feedback
+        const form = document.querySelector('form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const input = form.querySelector('input');
+            btn.innerText = 'Thank You!';
+            btn.disabled = true;
+            input.value = '';
+            input.disabled = true;
+        });
+    </script>
+</body>
+</html>
